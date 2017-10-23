@@ -23,5 +23,5 @@ ng set defaults.styleExt scss
 ```
 To avoid this in future projects you can set this default extension, when you're creating the application
 ```bash
-ng new memorygame --directory . --prefix itu --styles scss
+ng new memorygame --directory . --prefix itu --style scss
 ```
