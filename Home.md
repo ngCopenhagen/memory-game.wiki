@@ -3,7 +3,7 @@
 
 ## Getting started
 Each chapter in this workshop has it's own branch. 
-If you are not finished with the exercises you will be able to checkout the advised branch to follow along. 
+If you are not finished with the exercises in the given chapter, you will be able to checkout the advised branch to follow along. 
  
 ```bash
 git clone https://github.com/ngCopenhagen/memory-game
