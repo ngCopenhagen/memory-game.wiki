@@ -7,9 +7,6 @@ Change the html in src/app/app.component.html to:
 ```html
 <itu-gameboard></itu-gameboard>
 ```
-## Change the text of the gameboard component
-To change the text in the gameboard component go to src/app/gameboard/gameboard.component.ts
-
 ## Refactor the gameboard component to use an external template
 Please notice that using external templates are default using the Angular-CLI. 
 Therefore by not using "--inline-template" your component will be generated with an external template and style
