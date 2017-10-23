@@ -1,7 +1,4 @@
-## ngCopenhagen
-### Angular Workshop for Beginners
-
-## Create your first component 
+## Getting started 
 ```bash
 ng g component gameboard --inline-template
 ```
